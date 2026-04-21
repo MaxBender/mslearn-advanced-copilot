@@ -48,7 +48,50 @@ Once Copilot has helped you to create your test, try it. If this is not function
 
 
 It should give you another solution. Keep trying until you achieve the desired result.
+# Project Title
 
+## Description
+Brief description of what this project does.
+
+## Prerequisites
+- List any prerequisites, such as Node.js version, Python version, etc.
+- Example: Node.js v14 or higher
+
+## Installation
+1. Clone the repository:
+    ```
+    git clone https://github.com/username/repo-name.git
+    ```
+2. Navigate to the project directory:
+    ```
+    cd repo-name
+    ```
+3. Install dependencies:
+    ```
+    npm install
+    ```
+    (Or `pip install -r requirements.txt` for Python, etc.)
+
+## Running the Project
+1. Start the development server:
+    ```
+    npm start
+    ```
+    (Or `python app.py` for Python, etc.)
+2. Open your browser and go to `http://localhost:3000` (or the appropriate port).
+
+## Building for Production
+1. Build the project:
+    ```
+    npm run build
+    ```
+2. Serve the built files:
+    ```
+    npm run serve
+    ```
+
+## Testing
+Run tests with:
 ### 🐍 Step 3: Use an agent to write the project
 During this step we will be using an agent (workspace) to write the project documentation on how to run this project. In the GitHub Copilot Chat, we will try the following prompt:
 
